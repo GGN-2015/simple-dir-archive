@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+test_data/copy_folder
 
 # C extensions
 *.so
